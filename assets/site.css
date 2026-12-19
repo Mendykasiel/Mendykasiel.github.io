@@ -167,7 +167,9 @@ html.a11y-contrast{
 }
 html.a11y-contrast .card,html.a11y-contrast .cards li,html.a11y-contrast .panel,html.a11y-contrast .box{border-color:#000}
 .a11y{position:fixed;left:16px;bottom:16px;z-index:50;font-size:1rem}
-.a11y-toggle{background:var(--navy);color:#fff;border:2px solid #fff;border-radius:6px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.a11y-toggle{display:flex;align-items:center;justify-content:center;width:56px;height:56px;padding:0;background:#1a5fb4;color:#fff;border:3px solid #fff;border-radius:50%;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.a11y-toggle:hover{background:#15498a}
+html.a11y-contrast .a11y-toggle{background:#000}
 .a11y-toggle:focus-visible{outline:3px solid var(--burgundy);outline-offset:3px}
 .a11y-panel{position:absolute;left:0;bottom:calc(100% + 8px);background:#fff;color:#000;border:2px solid var(--navy);border-radius:8px;padding:12px;width:220px;display:flex;flex-direction:column;gap:6px;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 .a11y-panel[hidden]{display:none}

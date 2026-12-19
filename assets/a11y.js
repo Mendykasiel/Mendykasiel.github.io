@@ -27,7 +27,7 @@
     var box = document.createElement("div");
     box.className = "a11y";
     box.innerHTML =
-      '<button type="button" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel">נגישות</button>' +
+      '<button type="button" class="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" aria-label="תפריט נגישות" title="נגישות"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><circle cx="16" cy="5" r="2.8" fill="currentColor"/><path d="M14.5 9.5v8h7.2l3.6 7.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.5 13.2h6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M11.3 13.6a7.6 7.6 0 1 0 10.4 9.8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>' +
       '<div class="a11y-panel" id="a11y-panel" role="group" aria-label="הגדרות נגישות" hidden>' +
       '<p class="a11y-title">הגדרות נגישות</p>' +
       '<button type="button" data-act="bigger">הגדלת טקסט</button>' +
