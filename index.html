@@ -4,113 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MK Flow | אוטומציות ומערכות לתהליכי עבודה בארגון</title>
-<meta name="description" content="MK Flow — בניית אוטומציות ומערכות לתהליכי העבודה בארגון: דיווח, איסוף נתונים וחיבור בין מערכות. עוסק פטור, ירושלים.">
+<meta name="description" content="MK Flow — תכנון ובנייה של אוטומציות ומערכות לתהליכי העבודה בארגון: דיווח, איסוף נתונים וחיבור בין מערכות. עוסק פטור, ירושלים.">
 <meta name="facebook-domain-verification" content="k21q303lmmtw3e8tg6ooinibkc0mcx">
 <meta name="facebook-domain-verification" content="x2dpz2n7lnxnqzkt0w4z59ej478h01">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%232b3446'/><text x='32' y='45' font-size='34' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%23ffffff'>M<tspan fill='%23c4747d'>K</tspan></text></svg>">
-<style>
-  :root{
-    --navy:#2b3446;
-    --navy-deep:#1f2635;
-    --burgundy:#7a2c33;
-    --burgundy-light:#9c3a43;
-    --bg:#faf9f7;
-    --card:#ffffff;
-    --text:#2b3446;
-    --muted:#5c6471;
-    --line:#ddd9d3;
-    --on-dark:#f2f3f5;
-    --on-dark-muted:#ccd0d8;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{
-    font-family:"Segoe UI","Arial Hebrew",Arial,"Noto Sans Hebrew",system-ui,sans-serif;
-    background:var(--bg);color:var(--text);line-height:1.75;font-size:1.0625rem;
-  }
-  .wrap{max-width:900px;margin:0 auto;padding:0 24px}
-
-  a{color:var(--burgundy)}
-  a:hover{color:var(--burgundy-light)}
-  :focus-visible{outline:3px solid var(--burgundy);outline-offset:3px;border-radius:3px}
-  header :focus-visible,.hero :focus-visible{outline-color:#fff}
-
-  .skip{
-    position:absolute;right:-9999px;top:0;background:#fff;color:var(--burgundy);
-    padding:10px 18px;font-weight:700;z-index:10;border:2px solid var(--burgundy);
-  }
-  .skip:focus{right:12px;top:12px}
-
-  header{background:var(--navy);color:var(--on-dark);padding:16px 0}
-  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .brand{display:flex;align-items:center;gap:12px}
-  .mk-mark{font-weight:800;font-size:1.45rem;letter-spacing:.02em}
-  .mk-mark .k{color:#e0959d}
-  .brand-name{font-weight:400;font-size:1.02rem;border-inline-start:1px solid #6d7585;padding-inline-start:12px}
-  nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
-  nav a{color:var(--on-dark);text-decoration:none;font-size:.97rem}
-  nav a:hover{text-decoration:underline}
-
-  .hero{background:var(--navy-deep);color:var(--on-dark);padding:64px 0 70px}
-  .hero h1{font-size:clamp(1.75rem,4.5vw,2.6rem);font-weight:800;line-height:1.3;max-width:22ch}
-  .hero p{font-size:clamp(1.05rem,2.2vw,1.2rem);max-width:60ch;margin-top:20px;color:var(--on-dark-muted)}
-  .cta{
-    display:inline-block;margin-top:30px;background:var(--burgundy);color:#fff;
-    text-decoration:none;font-weight:700;padding:14px 34px;border-radius:8px;font-size:1.04rem;
-  }
-  .cta:hover{background:var(--burgundy-light);color:#fff}
-
-  section{padding:56px 0;border-top:1px solid var(--line)}
-  section:first-of-type{border-top:0}
-  h2{font-size:clamp(1.35rem,3vw,1.8rem);font-weight:800;margin-bottom:10px}
-  .sub{color:var(--muted);margin-bottom:32px;max-width:62ch}
-
-  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;list-style:none}
-  .services li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
-  .services h3{font-size:1.12rem;font-weight:700;margin-bottom:8px}
-  .services p{color:var(--muted);font-size:.98rem}
-
-  .about p{max-width:68ch}
-  .about p + p{margin-top:14px}
-
-  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
-  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
-  .contact-card h3{font-size:1.05rem;font-weight:700;margin-bottom:12px}
-  .contact-card dl{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:baseline}
-  .contact-card dt{font-weight:700;color:var(--muted);font-size:.93rem}
-  .contact-card dd{font-size:1rem}
-  .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-
-  footer{background:var(--navy-deep);color:var(--on-dark-muted);padding:32px 0;font-size:.93rem}
-  footer .legal{color:var(--on-dark);font-weight:700;font-size:1rem}
-  footer p{margin-top:6px}
-  footer ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap;margin-top:14px}
-  footer a{color:var(--on-dark)}
-  footer a:hover{color:#fff}
-  footer :focus-visible{outline-color:#fff}
-
-  @media (max-width:640px){
-    .hero{padding:46px 0 52px}
-    section{padding:44px 0}
-    nav ul{gap:14px}
-  }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
 <a class="skip" href="#main">דילוג לתוכן המרכזי</a>
 
-<header>
-  <div class="wrap topbar">
-    <div class="brand">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="MK Flow — דף הבית">
       <span class="mk-mark" aria-hidden="true">M<span class="k">K</span></span>
-      <span class="brand-name">MK Flow</span>
-    </div>
-    <nav aria-label="ניווט ראשי">
+      <span class="brand-name" aria-hidden="true">MK Flow<small>אוטומציות ומערכות לארגונים</small></span>
+    </a>
+    <nav class="main-nav" aria-label="ניווט ראשי">
       <ul>
-        <li><a href="#services">שירותים</a></li>
-        <li><a href="#about">על העסק</a></li>
+        <li><a href="#services">תחומי פעילות</a></li>
+        <li><a href="#ganflow">GanFlow</a></li>
+        <li><a href="#process">אופן העבודה</a></li>
+        <li><a href="#about">אודות</a></li>
         <li><a href="#contact">יצירת קשר</a></li>
       </ul>
     </nav>
@@ -121,45 +36,118 @@
 
   <div class="hero">
     <div class="wrap">
+      <p class="eyebrow">MK Flow · עוסק פטור · ירושלים</p>
       <h1>אוטומציות ומערכות לתהליכי העבודה בארגון</h1>
-      <p>MK Flow בונה אוטומציות ומערכות שמקלות על העבודה השוטפת — תהליכי דיווח, איסוף נתונים וחיבור בין מערכות קיימות, לפי האופן שבו הארגון עובד בפועל.</p>
-      <a class="cta" href="#contact">יצירת קשר</a>
+      <p>MK Flow מתכנן ובונה אוטומציות ומערכות מידע לתהליכי העבודה השוטפים בארגון: תהליכי דיווח, איסוף נתונים וחיבור בין מערכות קיימות. העבודה מותאמת לאופן שבו הארגון פועל בפועל, ומתבצעת בכפוף להוראות הדין החלות על המידע שהמערכת מעבדת.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">יצירת קשר</a>
+        <a class="btn btn-ghost" href="ganflow/index.html">לשירות GanFlow</a>
+      </div>
     </div>
   </div>
 
-  <section id="services">
+  <section class="block" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <h2>שירותים</h2>
-      <p class="sub">שלושה תחומי עבודה.</p>
-      <ul class="services">
+      <h2 id="services-title">תחומי פעילות</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="sub">העסק פועל בשלושה תחומים עיקריים. בכל אחד מהם העבודה נעשית בהתאם להתקשרות עם הלקוח ולצרכיו.</p>
+      <ul class="cards">
         <li>
           <h3>אוטומציה של תהליכי עבודה</h3>
-          <p>מיפוי תהליך ידני שחוזר על עצמו, ובנייה של אוטומציה שמריצה אותו במקומכם.</p>
+          <p>מיפוי של תהליך ידני שחוזר על עצמו, ובנייה של אוטומציה שמבצעת אותו באופן עקבי ומתועד, תוך צמצום הטעויות הכרוכות בעבודה ידנית.</p>
         </li>
         <li>
           <h3>מערכות דיווח ואיסוף נתונים</h3>
-          <p>מערכות שמרכזות דיווחים ונתונים ממספר גורמים למקום אחד מסודר, כולל דיווח מהנייד.</p>
+          <p>מערכות שמרכזות דיווחים ונתונים ממספר גורמים במקום אחד מסודר, לרבות דיווח מהטלפון הנייד, ומאפשרות להנהלה לעקוב אחריהם ולאשר אותם.</p>
         </li>
         <li>
           <h3>חיבור בין מערכות</h3>
-          <p>העברת מידע בין מערכות שכבר קיימות אצלכם, כדי שלא יהיה צורך להקליד את אותו נתון פעמיים.</p>
+          <p>העברת מידע בין מערכות הקיימות בארגון, כך שנתון שהוזן פעם אחת לא יוקלד שוב במערכת אחרת.</p>
         </li>
       </ul>
     </div>
   </section>
 
-  <section id="about" class="about">
-    <div class="wrap">
-      <h2>על העסק</h2>
-      <p>MK Flow הוא עסק עצמאי (עוסק פטור) הפועל מירושלים.</p>
-      <p>העסק עוסק בבניית אוטומציות ומערכות לתהליכי העבודה בארגון, עבור ארגונים בישראל.</p>
+  <section class="block alt" id="ganflow" aria-labelledby="ganflow-title">
+    <div class="wrap feature">
+      <div>
+        <h2 id="ganflow-title">GanFlow — דיווחי נוכחות לצוותי גנים</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <p>GanFlow הוא שירות של MK Flow לדיווח נוכחות ולניהול הדיווחים של צוותי גנים. אנשי הצוות מדווחים ב-WhatsApp, וההנהלה מאשרת את הדיווחים ומכינה את נתוני השכר בפורטל ייעודי.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="ganflow/index.html">פרטים על GanFlow</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>מסמכים של השירות</h3>
+        <ul class="checklist">
+          <li><a href="ganflow/index.html">דף השירות</a></li>
+          <li><a href="ganflow/privacy.html">מדיניות הפרטיות של GanFlow</a></li>
+          <li><a href="https://gan.mk-flow.com/">כניסה לפורטל ההנהלה של GanFlow</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section id="contact">
+  <section class="block" id="process" aria-labelledby="process-title">
     <div class="wrap">
-      <h2>יצירת קשר</h2>
-      <p class="sub">אפשר לפנות בדוא"ל, ונשוב אליכם.</p>
+      <h2 id="process-title">אופן העבודה</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="sub">כל פרויקט מתנהל בארבעה שלבים, ומעבר משלב לשלב נעשה באישור הלקוח.</p>
+      <ol class="steps">
+        <li>
+          <h3>אפיון</h3>
+          <p>שיחת היכרות ולמידה של התהליך הקיים: מי מעורב בו, אילו נתונים עוברים בו ואילו מערכות כבר פועלות בארגון.</p>
+        </li>
+        <li>
+          <h3>תכנון והצעה</h3>
+          <p>הצגת פתרון מוצע, היקף העבודה ולוחות הזמנים, לרבות המידע שהמערכת תעבד ואצל אילו ספקים הוא יישמר.</p>
+        </li>
+        <li>
+          <h3>פיתוח ובדיקות</h3>
+          <p>בניית המערכת ובדיקתה, תחילה בסביבת בדיקה ולאחר מכן מול הארגון, לפני הפעלה מלאה.</p>
+        </li>
+        <li>
+          <h3>הטמעה וליווי</h3>
+          <p>הדרכת המשתמשים, ליווי בתקופת ההפעלה הראשונה ותחזוקה שוטפת, בהתאם להתקשרות.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block alt" id="principles" aria-labelledby="principles-title">
+    <div class="wrap feature">
+      <div>
+        <h2 id="principles-title">פרטיות ואבטחת מידע</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <p>מערכות לתהליכי עבודה מעבדות לעיתים קרובות מידע אישי על עובדים ועל לקוחות. לכן שאלות הפרטיות ואבטחת המידע נבחנות כבר בשלב התכנון, ולא לאחר שהמערכת נבנתה.</p>
+      </div>
+      <div class="panel">
+        <h3>העקרונות שהעסק פועל לפיהם</h3>
+        <ul class="checklist">
+          <li>המידע משמש רק למטרה שלשמה נמסר.</li>
+          <li>הגישה למידע ניתנת לבעלי הרשאה בלבד.</li>
+          <li>ספקי התשתית ומקום שמירת המידע מוצגים ללקוח מראש.</li>
+          <li>כאשר העסק מעבד מידע עבור לקוח, הלקוח הוא שקובע את מטרת השימוש בו.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="wrap prose">
+      <h2 id="about-title">אודות</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <p>MK Flow הוא עסק עצמאי (עוסק פטור) הפועל מירושלים.</p>
+      <p>העסק מתכנן ובונה אוטומציות ומערכות לתהליכי העבודה בארגונים בישראל, ומפעיל את שירות GanFlow לדיווחי נוכחות של צוותי גנים.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">יצירת קשר</h2>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="sub">ניתן לפנות בדוא"ל, ונשוב אליכם.</p>
       <div class="contact-grid">
         <div class="contact-card">
           <h3>דרכי התקשרות</h3>
@@ -180,21 +168,40 @@
           </dl>
         </div>
       </div>
+      <p class="note">פנייה בדוא"ל מטופלת בהתאם ל<a href="privacy.html">מדיניות הפרטיות</a> של האתר.</p>
     </div>
   </section>
 
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <p class="legal">MK Flow</p>
-    <p>MK Flow · עוסק פטור · ירושלים</p>
-    <nav aria-label="קישורי תחתית">
-      <ul>
-        <li><a href="privacy.html">מדיניות פרטיות</a></li>
-        <li><a href="accessibility.html">הצהרת נגישות</a></li>
-      </ul>
-    </nav>
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <p class="mk-mark" aria-hidden="true">M<span class="k">K</span> Flow</p>
+        <p>אוטומציות ומערכות לתהליכי העבודה בארגון.</p>
+      </div>
+      <nav aria-label="מידע משפטי">
+        <h2>מידע משפטי</h2>
+        <ul>
+          <li><a href="privacy.html">מדיניות פרטיות</a></li>
+          <li><a href="ganflow/privacy.html">מדיניות הפרטיות של GanFlow</a></li>
+          <li><a href="accessibility.html">הצהרת נגישות</a></li>
+          <li><a href="terms.html">תנאי שימוש</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>יצירת קשר</h2>
+        <ul>
+          <li><a href="mailto:office@mk-flow.com" aria-label="שלחו לנו דוא&quot;ל: office@mk-flow.com"><span class="ltr">office@mk-flow.com</span></a></li>
+          <li>ירושלים</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal-line">
+      <span>© 2026 MK Flow · עוסק פטור · כל הזכויות שמורות</span>
+      <span>האתר אינו אוסף מידע ואינו משתמש בעוגיות</span>
+    </div>
   </div>
 </footer>
 

@@ -4,139 +4,186 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>מדיניות פרטיות | MK Flow</title>
-<meta name="description" content="מדיניות הפרטיות של MK Flow — מה נאסף באתר זה, ומה נאסף בשירות דיווחי הנוכחות בוואטסאפ.">
+<meta name="description" content="מדיניות הפרטיות של אתר MK Flow: איזה מידע נאסף, לאילו מטרות, עם מי הוא משותף ואילו זכויות עומדות לכם לפי חוק הגנת הפרטיות.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%232b3446'/><text x='32' y='45' font-size='34' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%23ffffff'>M<tspan fill='%23c4747d'>K</tspan></text></svg>">
-<style>
-  :root{
-    --navy:#2b3446;--navy-deep:#1f2635;--burgundy:#7a2c33;--burgundy-light:#9c3a43;
-    --bg:#faf9f7;--card:#ffffff;--text:#2b3446;--muted:#5c6471;--line:#ddd9d3;
-    --on-dark:#f2f3f5;--on-dark-muted:#ccd0d8;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{
-    font-family:"Segoe UI","Arial Hebrew",Arial,"Noto Sans Hebrew",system-ui,sans-serif;
-    background:var(--bg);color:var(--text);line-height:1.8;font-size:1.0625rem;
-  }
-  .wrap{max-width:780px;margin:0 auto;padding:0 24px}
-  a{color:var(--burgundy)}
-  a:hover{color:var(--burgundy-light)}
-  :focus-visible{outline:3px solid var(--burgundy);outline-offset:3px;border-radius:3px}
-
-  .skip{position:absolute;right:-9999px;top:0;background:#fff;color:var(--burgundy);padding:10px 18px;font-weight:700;z-index:10;border:2px solid var(--burgundy)}
-  .skip:focus{right:12px;top:12px}
-
-  header{background:var(--navy);color:var(--on-dark);padding:16px 0}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .mk-mark{font-weight:800;font-size:1.3rem}
-  .mk-mark .k{color:#e0959d}
-  header a{color:var(--on-dark);text-decoration:none;font-size:.96rem}
-  header a:hover{text-decoration:underline}
-  header :focus-visible{outline-color:#fff}
-
-  main{padding:44px 0 60px}
-  h1{font-size:clamp(1.6rem,4vw,2.1rem);font-weight:800;margin-bottom:6px}
-  .updated{color:var(--muted);font-size:.92rem;margin-bottom:28px}
-  h2{font-size:1.25rem;font-weight:800;margin:34px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
-  h3{font-size:1.05rem;font-weight:700;margin:22px 0 6px}
-  p{margin-bottom:12px}
-  ul{padding-inline-start:24px;margin-bottom:12px}
-  li{margin-bottom:6px}
-  .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:16px 0}
-  .box p:last-child{margin-bottom:0}
-  .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-
-  footer{background:var(--navy-deep);color:var(--on-dark-muted);padding:32px 0;font-size:.93rem}
-  footer .legal{color:var(--on-dark);font-weight:700;font-size:1rem}
-  footer p{margin-top:6px;margin-bottom:0}
-  footer ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;padding:0}
-  footer a{color:var(--on-dark)}
-  footer a:hover{color:#fff}
-  footer :focus-visible{outline-color:#fff}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
 <a class="skip" href="#main">דילוג לתוכן המרכזי</a>
 
-<header>
+<header class="site-header">
   <div class="wrap">
-    <span class="mk-mark">M<span class="k">K</span> · Flow</span>
-    <nav aria-label="ניווט משני">
-      <a href="index.html">חזרה לדף הבית</a>
+    <a class="brand" href="index.html" aria-label="MK Flow — דף הבית">
+      <span class="mk-mark" aria-hidden="true">M<span class="k">K</span></span>
+      <span class="brand-name" aria-hidden="true">MK Flow<small>אוטומציות ומערכות לארגונים</small></span>
+    </a>
+    <nav class="main-nav" aria-label="ניווט ראשי">
+      <ul>
+        <li><a href="index.html#services">תחומי פעילות</a></li>
+        <li><a href="ganflow/index.html">GanFlow</a></li>
+        <li><a href="index.html#about">אודות</a></li>
+        <li><a href="index.html#contact">יצירת קשר</a></li>
+      </ul>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="wrap">
 
-  <h1>מדיניות פרטיות</h1>
-  <p class="updated">עדכון אחרון: דצמבר 2026</p>
-
-  <p>מדיניות זו מתארת איזה מידע אישי נאסף על ידי <strong>MK Flow</strong>, לאיזו מטרה, מה נעשה בו, ואילו זכויות עומדות לכם לפי חוק הגנת הפרטיות, התשמ"א-1981 (לרבות לאחר תיקון 13 לחוק).</p>
-
-  <div class="box">
-    <p><strong>בעל המידע ואיש הקשר לפניות בנושא פרטיות:</strong></p>
-    <p>MK Flow (עוסק פטור)<br>
-    ירושלים<br>
-    דוא"ל: <a href="mailto:office@mk-flow.com" aria-label="שלחו לנו דוא&quot;ל: office@mk-flow.com"><span class="ltr">office@mk-flow.com</span></a></p>
+  <div class="page-head">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="מיקום בעמוד">
+        <ol>
+          <li><a href="index.html">דף הבית</a></li>
+          <li><span aria-current="page">מדיניות פרטיות</span></li>
+        </ol>
+      </nav>
+      <h1>מדיניות פרטיות</h1>
+      <p>עדכון אחרון: דצמבר 2026</p>
+    </div>
   </div>
 
-  <p>המדיניות מחולקת לשני חלקים, מפני שמדובר בשני דברים שונים: <strong>אתר האינטרנט הזה</strong>, ו<strong>שירות דיווחי הנוכחות בוואטסאפ</strong> שהעסק מפעיל עבור לקוחותיו.</p>
+  <div class="wrap doc">
 
-  <h2>חלק א' — אתר האינטרנט הזה</h2>
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">תוכן העניינים</h2>
+      <ol>
+        <li><a href="#general">כללי</a></li>
+        <li><a href="#controller">בעל השליטה במידע</a></li>
+        <li><a href="#website">המידע הנאסף באתר</a></li>
+        <li><a href="#hosting">אירוח האתר</a></li>
+        <li><a href="#contacting">פנייה בדוא"ל</a></li>
+        <li><a href="#ai">שימוש בכלי בינה מלאכותית</a></li>
+        <li><a href="#third-parties">מסירת מידע לצדדים שלישיים</a></li>
+        <li><a href="#abroad">העברת מידע אל מחוץ לישראל</a></li>
+        <li><a href="#retention">תקופת שמירת המידע</a></li>
+        <li><a href="#security">אבטחת מידע</a></li>
+        <li><a href="#marketing">דיוור ישיר</a></li>
+        <li><a href="#ganflow">שירות GanFlow</a></li>
+        <li><a href="#client-data">מידע המתקבל מלקוחות</a></li>
+        <li><a href="#rights">זכויותיכם</a></li>
+        <li><a href="#changes">שינויים במדיניות</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
+      </ol>
+    </nav>
 
-  <h3>האתר אינו אוסף עליכם מידע</h3>
-  <p>אתר זה הוא אתר סטטי — דפי HTML בלבד. לצורך הבהירות, בפירוט:</p>
-  <ul>
-    <li><strong>אין באתר טפסים.</strong> לא ניתן להזין בו שם, טלפון, דוא"ל או כל פרט אחר.</li>
-    <li><strong>אין באתר מערכת אנליטיקה.</strong> לא מותקנים בו Google&nbsp;Analytics, פיקסל של Meta, או כלי מדידה אחר כלשהו.</li>
-    <li><strong>האתר אינו שותל עוגיות (cookies).</strong> לא עוגיות שלנו ולא עוגיות של צד שלישי, ולכן גם אין צורך בבאנר הסכמה לעוגיות.</li>
-    <li><strong>אין באתר סקריפטים או משאבים של צד שלישי.</strong> אין גופנים חיצוניים, אין ספריות מרוחקות, אין וידג'טים משובצים ואין כפתורי שיתוף לרשתות חברתיות. כל התוכן והעיצוב נטענים מהאתר עצמו.</li>
-    <li><strong>אין הרשמה ואין חשבונות משתמש.</strong></li>
-    <li><strong>איננו מבצעים פרופיילינג ואיננו מוכרים מידע.</strong></li>
-  </ul>
-  <p>המשמעות: גלישה באתר זה, כשלעצמה, אינה יוצרת אצלנו רישום כלשהו עליכם.</p>
+    <div class="doc-body">
 
-  <h3>אירוח האתר</h3>
-  <p>האתר מתארח בשירות <strong>GitHub&nbsp;Pages</strong> של חברת GitHub,&nbsp;Inc. כמו כל שרת אינטרנט, שרתי הספק עשויים לתעד בלוגים טכניים את נתוני הבקשה (למשל כתובת IP, סוג הדפדפן והדף שנטען) לצורכי תפעול ואבטחה. תיעוד זה נעשה על ידי הספק ובשליטתו, ואנו איננו ניגשים אליו, איננו מקבלים ממנו דוחות ואיננו עושים בו שימוש. פרטים על עיבוד המידע אצל הספק מופיעים במדיניות הפרטיות של GitHub.</p>
+      <h2 id="general">1. כללי</h2>
+      <p>ברוכים הבאים לאתר של <strong>MK Flow</strong>, המצוי בכתובת <span class="ltr">https://mk-flow.com</span> (להלן: "האתר"). מדיניות זו מפרטת איזה מידע אישי נאסף במסגרת האתר ובמסגרת פנייה לעסק, לאילו מטרות הוא משמש, עם מי הוא משותף, וכיצד ניתן לממש את הזכויות הקבועות בחוק הגנת הפרטיות, התשמ"א-1981, לרבות לאחר תיקון 13 לחוק.</p>
+      <p>המדיניות מנוסחת בלשון רבים מטעמי נוחות בלבד, והיא מתייחסת לכל המגדרים באופן שווה.</p>
 
-  <h3>פנייה אלינו</h3>
-  <p>אם תבחרו לפנות אלינו בדוא"ל מיוזמתכם — הפנייה עצמה, על הפרטים שתכללו בה, נשמרת בתיבת הדוא"ל או ביומן השיחות שלנו. השימוש בה הוא לצורך המענה לפנייה ולניהול הקשר העסקי בלבד, והיא נשמרת כל עוד הדבר נדרש לצורך זה או לפי חובת שמירה שבדין.</p>
+      <h2 id="controller">2. בעל השליטה במידע</h2>
+      <div class="box">
+        <p><strong>בעל השליטה במידע ואיש הקשר לפניות בנושא פרטיות:</strong></p>
+        <p>MK Flow (עוסק פטור)<br>
+        ירושלים<br>
+        דוא"ל: <a href="mailto:office@mk-flow.com" aria-label="שלחו לנו דוא&quot;ל: office@mk-flow.com"><span class="ltr">office@mk-flow.com</span></a></p>
+      </div>
 
-  <h2>חלק ב' — שירות GanFlow (דיווחי נוכחות של צוותי גנים ב-WhatsApp)</h2>
+      <h2 id="website">3. המידע הנאסף באתר</h2>
+      <p>האתר הוא אתר סטטי, הבנוי מדפי HTML בלבד, ואינו אוסף מידע אישי על הגולשים בו. בפירוט:</p>
+      <ul>
+        <li><strong>אין באתר טפסים.</strong> לא ניתן להזין בו שם, מספר טלפון, כתובת דוא"ל או כל פרט אחר.</li>
+        <li><strong>אין באתר כלי מדידה או ניתוח.</strong> לא מותקנים בו Google&nbsp;Analytics, פיקסל של Meta או כלי דומה.</li>
+        <li><strong>האתר אינו משתמש בעוגיות (cookies)</strong>, לא של העסק ולא של צד שלישי, ולכן אין בו באנר הסכמה לעוגיות.</li>
+        <li><strong>האתר אינו טוען משאבים מצד שלישי.</strong> אין בו גופנים חיצוניים, ספריות קוד מרוחקות, רכיבים משובצים או כפתורי שיתוף. כל התוכן והעיצוב נטענים מהאתר עצמו.</li>
+        <li><strong>אין באתר הרשמה או חשבונות משתמש.</strong></li>
+        <li><strong>העסק אינו מבצע פרופיילינג ואינו מוכר מידע.</strong></li>
+      </ul>
+      <p>המשמעות: גלישה באתר, כשלעצמה, אינה יוצרת אצל העסק רישום כלשהו לגביכם.</p>
+      <p>פורטל ההנהלה של שירות GanFlow, הפועל בכתובת נפרדת, <span class="ltr">gan.mk-flow.com</span>, אינו חלק מאתר זה. השימוש בו מוסדר במדיניות הפרטיות של GanFlow (ראו סעיף 12).</p>
 
-  <p>לשירות GanFlow יש מדיניות פרטיות נפרדת ומפורטת, שמתארת איזה מידע השירות מעבד, לאיזו מטרה, אצל אילו ספקים, לכמה זמן הוא נשמר ואיך מבקשים לעיין בו או למחוק אותו: <a href="ganflow/privacy.html">מדיניות הפרטיות של GanFlow</a>.</p>
+      <h2 id="hosting">4. אירוח האתר</h2>
+      <p>האתר מתארח בשירות <strong>GitHub&nbsp;Pages</strong> של חברת GitHub,&nbsp;Inc. כמו כל שרת אינטרנט, שרתי הספק עשויים לתעד בקובצי רישום טכניים את נתוני הבקשה (למשל כתובת IP, סוג הדפדפן והדף שנטען) לצורכי תפעול ואבטחה. תיעוד זה נעשה על ידי הספק ובשליטתו. העסק אינו ניגש אליו, אינו מקבל ממנו דוחות ואינו עושה בו שימוש. פרטים על עיבוד המידע אצל הספק מופיעים במדיניות הפרטיות של GitHub.</p>
 
-  <h2>מידע שמתקבל במסגרת עבודת הפיתוח</h2>
-  <p>במסגרת בניית אוטומציות ומערכות ללקוחות, העסק עשוי לקבל מהלקוח נתונים וחומרים לצורך ביצוע העבודה. חומרים אלה מעובדים <strong>עבור הלקוח ובהתאם להתקשרות עמו</strong>, משמשים אך ורק לצורך ביצוע העבודה שהוזמנה, ואינם מועברים לצד שלישי אלא בהסכמת הלקוח או לפי חובה שבדין. בעל העסק כפוף לחובת סודיות ביחס לחומרים אלה.</p>
+      <h2 id="contacting">5. פנייה בדוא"ל</h2>
+      <p>פנייה לעסק בדוא"ל נעשית מרצונכם, ואינכם חייבים על פי דין למסור לעסק מידע כלשהו. אם תבחרו לפנות, יישמרו אצל העסק הפנייה עצמה והפרטים שתכללו בה, כגון שם, כתובת דוא"ל, שם הארגון ותוכן ההודעה.</p>
+      <p>המידע ישמש לצורך מענה לפנייה ולניהול הקשר העסקי עמכם בלבד. ללא המידע הדרוש למענה, לא ניתן יהיה להשיב לפנייה.</p>
+      <p>דואר הנשלח לכתובת <span class="ltr">office@mk-flow.com</span> מועבר באמצעות שירות ניתוב הדואר של <strong>Cloudflare</strong> אל תיבת דואר המתנהלת אצל <strong>Google</strong>, ונשמר בה.</p>
 
-  <h2>הזכויות שלכם</h2>
-  <p>לפי חוק הגנת הפרטיות, התשמ"א-1981, ובכפוף לתנאים ולסייגים הקבועים בו, עומדות לכם הזכויות הבאות ביחס למידע אישי המוחזק אצלנו:</p>
-  <ul>
-    <li><strong>זכות עיון</strong> — לדעת אם מוחזק אצלנו מידע עליכם, ולעיין בו.</li>
-    <li><strong>זכות תיקון</strong> — לבקש לתקן מידע שאינו נכון, שלם, ברור או מעודכן.</li>
-    <li><strong>זכות מחיקה</strong> — לבקש את מחיקת המידע, בכפוף לחובות שמירה הקבועות בדין.</li>
-    <li><strong>זכות לקבל מידע על השימוש</strong> — לדעת לאיזו מטרה המידע נאסף ולמי הוא נמסר.</li>
-  </ul>
-  <p>לממש כל אחת מהזכויות האלה אפשר בפנייה לכתובת הדוא"ל שלמעלה. נשיב לפנייה בתוך הזמן הקבוע בדין. אם לא הייתם מרוצים מהטיפול, אתם רשאים לפנות אל <strong>הרשות להגנת הפרטיות</strong> במשרד המשפטים.</p>
+      <h2 id="ai">6. שימוש בכלי בינה מלאכותית</h2>
+      <p>לצורך ייעול העבודה, העסק עשוי להיעזר בכלי בינה מלאכותית של ספקים חיצוניים לסיכום פניות, לניסוח תשובות ולניהול הקשר העסקי. השימוש נעשה בהתאם להוראות חוק הגנת הפרטיות, ותוך שמירה על עקרונות של צמצום המידע, אבטחתו ושימוש בו למטרה שלשמה נמסר בלבד.</p>
+      <p>אם אינכם מעוניינים שפנייתכם תטופל באמצעות כלים כאלה, ציינו זאת בפנייה, והיא תטופל ללא שימוש בהם.</p>
 
-  <h2>שינויים במדיניות</h2>
-  <p>מדיניות זו עשויה להתעדכן. גרסה מעודכנת תפורסם בעמוד זה, ותאריך "עדכון אחרון" שבראשו ישקף את מועד השינוי.</p>
+      <h2 id="third-parties">7. מסירת מידע לצדדים שלישיים</h2>
+      <p>העסק אינו מוכר מידע אישי ואינו מוסר אותו לצדדים שלישיים, למעט במקרים הבאים:</p>
+      <ul>
+        <li>לספקי שירות הפועלים עבור העסק, ובמידה הנדרשת לשירות שהם נותנים: אירוח האתר (GitHub), ניתוב הדואר (Cloudflare), תיבת הדואר (Google), וכלי בינה מלאכותית כאמור בסעיף 6;</li>
+        <li>כאשר הדבר נדרש על פי דין, צו שיפוטי או דרישה של רשות מוסמכת;</li>
+        <li>במקרה של מחלוקת משפטית בינכם לבין העסק, ככל שהמידע נדרש לבירורה;</li>
+        <li>בכל מקרה אחר, בהסכמתכם המפורשת.</li>
+      </ul>
+      <p>האתר עשוי לכלול קישורים לאתרים חיצוניים. מדיניות זו אינה חלה עליהם, ומומלץ לעיין במדיניות הפרטיות של כל אתר כזה.</p>
 
-</div>
+      <h2 id="abroad">8. העברת מידע אל מחוץ לישראל</h2>
+      <p>ספקי השירות המפורטים בסעיף 7 הם חברות בינלאומיות, ועשויים לשמור ולעבד את המידע בשרתים הנמצאים מחוץ לישראל. העברת המידע נעשית בהתאם לתקנות הגנת הפרטיות (העברת מידע אל מאגרי מידע שמחוץ לגבולות המדינה), ובמידה הנדרשת לשירות בלבד.</p>
+
+      <h2 id="retention">9. תקופת שמירת המידע</h2>
+      <p>מידע שהתקבל בפנייה נשמר כל עוד הוא נדרש לצורך המענה ולניהול הקשר העסקי, או כל עוד הדין מחייב לשמור אותו. כאשר המידע אינו נדרש עוד, הוא נמחק.</p>
+
+      <h2 id="security">10. אבטחת מידע</h2>
+      <p>העסק נוקט אמצעים סבירים ומקובלים לאבטחת המידע שבידיו, בהתאם לתקנות הגנת הפרטיות (אבטחת מידע), התשע"ז-2017. עם זאת, אין מערכת חסינה לחלוטין מפני חדירה, ולכן העסק אינו יכול להבטיח הגנה מוחלטת על המידע.</p>
+
+      <h2 id="marketing">11. דיוור ישיר</h2>
+      <p>העסק אינו שולח דברי פרסומת או דיוור ישיר. מסירת פרטים לצורך פנייה אינה מהווה הסכמה לקבלת דברי פרסומת. אם בעתיד יבקש העסק לשלוח דיוור כזה, הדבר ייעשה רק לאחר קבלת הסכמה נפרדת ומפורשת, כנדרש בחוק התקשורת (בזק ושידורים), התשמ"ב-1982, ותינתן אפשרות לבטל את ההסכמה בכל עת.</p>
+
+      <h2 id="ganflow">12. שירות GanFlow</h2>
+      <p>GanFlow הוא שירות של MK Flow לדיווחי נוכחות של צוותי גנים ב-WhatsApp. במסגרת השירות, העסק מעבד מידע עבור הארגון המעסיק ובהתאם להוראותיו, ותפקידו שונה מתפקידו באתר זה. לכן לשירות יש מדיניות פרטיות נפרדת ומפורטת, המתארת איזה מידע השירות מעבד, לאיזו מטרה, אצל אילו ספקים, לכמה זמן הוא נשמר ואיך מבקשים לעיין בו או למחוק אותו: <a href="ganflow/privacy.html">מדיניות הפרטיות של GanFlow</a>.</p>
+
+      <h2 id="client-data">13. מידע המתקבל מלקוחות</h2>
+      <p>במסגרת בניית אוטומציות ומערכות ללקוחות, העסק עשוי לקבל מהלקוח נתונים וחומרים לצורך ביצוע העבודה. חומרים אלה מעובדים <strong>עבור הלקוח ובהתאם להתקשרות עמו</strong>, משמשים אך ורק לצורך ביצוע העבודה שהוזמנה, ואינם מועברים לצד שלישי אלא בהסכמת הלקוח או על פי דין. בעל העסק מחויב בשמירת סודיות ביחס לחומרים אלה.</p>
+
+      <h2 id="rights">14. זכויותיכם</h2>
+      <p>על פי חוק הגנת הפרטיות, ובכפוף לתנאים ולסייגים הקבועים בו, עומדות לכם הזכויות הבאות ביחס למידע אישי המוחזק אצל העסק:</p>
+      <ul>
+        <li><strong>זכות עיון:</strong> לדעת אם מוחזק אצל העסק מידע עליכם, ולעיין בו. הבקשה יכולה להיות מוגשת על ידיכם, על ידי מי שהסמכתם לכך בכתב או על ידי אפוטרופוס.</li>
+        <li><strong>זכות תיקון:</strong> לבקש לתקן מידע שאינו נכון, שלם, ברור או מעודכן.</li>
+        <li><strong>זכות מחיקה:</strong> לבקש למחוק את המידע, בכפוף לחובות שמירה הקבועות בדין.</li>
+        <li><strong>זכות לקבל מידע על השימוש:</strong> לדעת לאיזו מטרה המידע נאסף ולמי הוא נמסר.</li>
+      </ul>
+      <p>לשם מימוש זכויות אלה ניתן לפנות לכתובת הדוא"ל שבסעיף 2. העסק ישיב לפנייה בתוך המועד הקבוע בדין. אם אינכם שבעי רצון מהטיפול בפנייה, אתם רשאים לפנות אל <strong>הרשות להגנת הפרטיות</strong> במשרד המשפטים.</p>
+
+      <h2 id="changes">15. שינויים במדיניות</h2>
+      <p>העסק רשאי לעדכן מדיניות זו מעת לעת. הגרסה המעודכנת תפורסם בעמוד זה, ותאריך העדכון שבראשו ישקף את מועד השינוי. שינוי מהותי באופן השימוש במידע שכבר נמסר לא ייעשה ללא הודעה מתאימה.</p>
+
+      <h2 id="contact">16. יצירת קשר</h2>
+      <p>לכל שאלה או בקשה בנושא מדיניות זו ניתן לפנות אל MK Flow בדוא"ל: <a href="mailto:office@mk-flow.com" aria-label="שלחו לנו דוא&quot;ל: office@mk-flow.com"><span class="ltr">office@mk-flow.com</span></a>.</p>
+
+    </div>
+  </div>
+
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <p class="legal">MK Flow</p>
-    <p>MK Flow · עוסק פטור · ירושלים</p>
-    <nav aria-label="קישורי תחתית">
-      <ul>
-        <li><a href="index.html">דף הבית</a></li>
-        <li><a href="accessibility.html">הצהרת נגישות</a></li>
-      </ul>
-    </nav>
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <p class="mk-mark" aria-hidden="true">M<span class="k">K</span> Flow</p>
+        <p>אוטומציות ומערכות לתהליכי העבודה בארגון.</p>
+      </div>
+      <nav aria-label="מידע משפטי">
+        <h2>מידע משפטי</h2>
+        <ul>
+          <li><a href="privacy.html" aria-current="page">מדיניות פרטיות</a></li>
+          <li><a href="ganflow/privacy.html">מדיניות הפרטיות של GanFlow</a></li>
+          <li><a href="accessibility.html">הצהרת נגישות</a></li>
+          <li><a href="terms.html">תנאי שימוש</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>יצירת קשר</h2>
+        <ul>
+          <li><a href="mailto:office@mk-flow.com" aria-label="שלחו לנו דוא&quot;ל: office@mk-flow.com"><span class="ltr">office@mk-flow.com</span></a></li>
+          <li>ירושלים</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal-line">
+      <span>© 2026 MK Flow · עוסק פטור · כל הזכויות שמורות</span>
+      <span>האתר אינו אוסף מידע ואינו משתמש בעוגיות</span>
+    </div>
   </div>
 </footer>
 
