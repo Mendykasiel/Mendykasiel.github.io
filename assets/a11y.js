@@ -4,6 +4,8 @@
   var root = document.documentElement;
   var state = { size: 0, contrast: false, links: false, font: false };
   try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); for (var k in state) if (k in s) state[k] = s[k]; } catch (e) {}
+  state.size = Math.max(0, Math.min(2, parseInt(state.size, 10) || 0));
+  state.contrast = state.contrast === true; state.links = state.links === true; state.font = state.font === true;
 
   function apply() {
     root.classList.remove("a11y-size-1", "a11y-size-2");
