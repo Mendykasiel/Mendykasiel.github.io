@@ -33,6 +33,7 @@ a:hover{color:var(--burgundy-light)}
   padding:10px 18px;font-weight:700;z-index:10;border:2px solid var(--burgundy);
 }
 .skip:focus{right:12px;top:12px}
+.skip:focus-visible{outline-color:#fff}
 
 /* כותרת עליונה */
 .site-header{background:var(--navy);color:var(--on-dark);border-bottom:3px solid var(--burgundy)}
